@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# downloaded NBA data
+data/cache/
+
+# personal betting data
+data/history.csv
+data/log.csv
+data/tonight_backup_*.csv
+tonight.csv
+parlays.csv
